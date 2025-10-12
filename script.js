@@ -5,7 +5,7 @@ class KuisMatematika {
   "soal": [
     {
       "id": "soal001-nomor001",
-      "soal": "Hasil dari 28 + 45 : 9 - 6 × 3 adalah...",
+      "soal": "Hasil dari 28 + 45 : 9 - 6 × 3 adalah ....",
       "jawaban": 15,
       "pilihan": [
         { "id": "soal001-nomor001-A", "nilai": 19 },
@@ -16,7 +16,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor002",
-      "soal": "FPB dari 36 dan 60 adalah...",
+      "soal": "FPB dari 36 dan 60 adalah ....",
       "jawaban": 12,
       "pilihan": [
         { "id": "soal001-nomor002-A", "nilai": 6 },
@@ -27,7 +27,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor003",
-      "soal": "KPK dari 12, 15, dan 20 adalah...",
+      "soal": "KPK dari 12, 15, dan 20 adalah ....",
       "jawaban": 60,
       "pilihan": [
         { "id": "soal001-nomor003-A", "nilai": 60 },
@@ -38,7 +38,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor004",
-      "soal": "Bentuk desimal dari 5/8 adalah...",
+      "soal": "Bentuk desimal dari 5/8 adalah ....",
       "jawaban": 0.625,
       "pilihan": [
         { "id": "soal001-nomor004-A", "nilai": 0.525 },
@@ -49,7 +49,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor005",
-      "soal": "35% dari 800 adalah...",
+      "soal": "35% dari 800 adalah ....",
       "jawaban": 280,
       "pilihan": [
         { "id": "soal001-nomor005-A", "nilai": 250 },
@@ -60,7 +60,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor006",
-      "soal": "Hasil dari 2 1/4 + 1,75 – 1 1/2 adalah...",
+      "soal": "Hasil dari 2 1/4 + 1,75 - 1 1/2 adalah ....",
       "jawaban": 2.5,
       "pilihan": [
         { "id": "soal001-nomor006-A", "nilai": 2.15 },
@@ -71,8 +71,8 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor007",
-      "soal": "Urutan pecahan dari yang terkecil ke terbesar dari 2/3, 0,65, 5/8, 70% adalah...",
-      "jawaban": "5/8, 0.65, 2/3, 70%",
+      "soal": "Urutan pecahan dari yang terkecil ke terbesar dari 2/3, 0,65, 5/8, 70% adalah ....",
+      "jawaban": "5/8, 0,65, 2/3, 70%",
       "pilihan": [
         { "id": "soal001-nomor007-A", "nilai": "5/8, 0,65, 2/3, 70%" },
         { "id": "soal001-nomor007-B", "nilai": "5/8, 0,65, 70%, 2/3" },
@@ -82,7 +82,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor008",
-      "soal": "Hasil dari 125 – (48 : 6) + 12 × 3 adalah...",
+      "soal": "Hasil dari 125 - (48 : 6) + 12 × 3 adalah ....",
       "jawaban": 153,
       "pilihan": [
         { "id": "soal001-nomor008-A", "nilai": 143 },
@@ -93,7 +93,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor009",
-      "soal": "Pak Rudi menabung Rp 1.200.000,00 dengan bunga 6% per tahun. Bunga yang diterima setelah 9 bulan adalah...",
+      "soal": "Pak Rudi menabung Rp1.200.000,00 dengan bunga 6% per tahun. Bunga yang diterima setelah 9 bulan menabung adalah ....",
       "jawaban": 54000,
       "pilihan": [
         { "id": "soal001-nomor009-A", "nilai": 54000 },
@@ -104,18 +104,18 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor010",
-      "soal": "Hasil dari 3/4 × 2/3 + 1/2 adalah...",
+      "soal": "Hasil dari 3/4 × 2/3 + 1/2 adalah ....",
       "jawaban": 1,
       "pilihan": [
         { "id": "soal001-nomor010-A", "nilai": 1 },
-        { "id": "soal001-nomor010-B", "nilai": 1.25 },
-        { "id": "soal001-nomor010-C", "nilai": 1.5 },
-        { "id": "soal001-nomor010-D", "nilai": 1.75 }
+        { "id": "soal001-nomor010-B", "nilai": "1 1/4" },
+        { "id": "soal001-nomor010-C", "nilai": "1 1/2" },
+        { "id": "soal001-nomor010-D", "nilai": "1 3/4" }
       ]
     },
     {
       "id": "soal001-nomor011",
-      "soal": "Harga sebuah buku Rp 15.000,00. Jika mendapat diskon 20%, harga buku setelah diskon adalah...",
+      "soal": "Harga sebuah buku adalah Rp15.000,00. Jika mendapat diskon 20%, harga buku setelah diskon adalah ....",
       "jawaban": 12000,
       "pilihan": [
         { "id": "soal001-nomor011-A", "nilai": 11000 },
@@ -126,7 +126,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor012",
-      "soal": "Perbandingan umur Andi dan Budi adalah 3 : 5. Jika jumlah umur mereka 32 tahun, umur Budi adalah...",
+      "soal": "Perbandingan umur Andi dan Budi adalah 3 : 5. Jika jumlah umur mereka jika digabung adalah 32 tahun, maka umur Budi adalah ....",
       "jawaban": 20,
       "pilihan": [
         { "id": "soal001-nomor012-A", "nilai": 12 },
@@ -137,7 +137,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor013",
-      "soal": "Hasil dari 1,25 × 0,8 : 0,5 adalah...",
+      "soal": "Hasil dari 1,25 × 0,8 : 0,5 adalah ....",
       "jawaban": 2.0,
       "pilihan": [
         { "id": "soal001-nomor013-A", "nilai": 1.5 },
@@ -148,18 +148,18 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor014",
-      "soal": "Bilangan prima antara 20 dan 30 adalah...",
-      "jawaban": "23, 29",
+      "soal": "Bilangan prima antara 20 dan 50 adalah ....",
+      "jawaban": "23, 29, 31, 37, 41, 43, dan 47",
       "pilihan": [
-        { "id": "soal001-nomor014-A", "nilai": "21, 23, 27" },
-        { "id": "soal001-nomor014-B", "nilai": "21, 23, 29" },
-        { "id": "soal001-nomor014-C", "nilai": "23, 27, 29" },
-        { "id": "soal001-nomor014-D", "nilai": "23, 29" }
+        { "id": "soal001-nomor014-A", "nilai": "23, 25, 31, 37, 41, 43, dan 47" },
+        { "id": "soal001-nomor014-B", "nilai": "23, 27, 29, 37, 41, 43, dan 47" },
+        { "id": "soal001-nomor014-C", "nilai": "23, 29, 31, 35, 41, 43, dan 47" },
+        { "id": "soal001-nomor014-D", "nilai": "23, 29, 31, 37, 41, 43, dan 47" }
       ]
     },
     {
       "id": "soal001-nomor015",
-      "soal": "Hasil dari 4² + √144 – 3³ adalah...",
+      "soal": "Hasil dari 4² + √144 - 3³ adalah ....",
       "jawaban": 1,
       "pilihan": [
         { "id": "soal001-nomor015-A", "nilai": 1 },
@@ -170,7 +170,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor016",
-      "soal": "Keliling sebuah persegi panjang 54 cm. Jika panjangnya 18 cm, maka lebarnya adalah...",
+      "soal": "Keliling sebuah persegi panjang adalah 54 cm. Jika panjangnya 18 cm, maka lebarnya adalah ....",
       "jawaban": 9,
       "pilihan": [
         { "id": "soal001-nomor016-A", "nilai": 8 },
@@ -181,7 +181,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor017",
-      "soal": "Luas sebuah segitiga 96 cm². Jika alasnya 16 cm, maka tingginya adalah...",
+      "soal": "Luas sebuah segitiga adalah 96 cm². Jika alasnya 16 cm, maka tingginya adalah ....",
       "jawaban": 12,
       "pilihan": [
         { "id": "soal001-nomor017-A", "nilai": 14 },
@@ -192,7 +192,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor018",
-      "soal": "Sebuah kubus memiliki panjang rusuk 15 cm. Volume kubus tersebut adalah...",
+      "soal": "Sebuah kubus memiliki panjang rusuk 15 cm. Maka volume kubus tersebut adalah ....",
       "jawaban": 3375,
       "pilihan": [
         { "id": "soal001-nomor018-A", "nilai": 3275 },
@@ -203,7 +203,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor019",
-      "soal": "Sebuah lingkaran memiliki diameter 42 cm. Luas lingkaran tersebut adalah... (π = 22/7)",
+      "soal": "Sebuah lingkaran memiliki diameter 42 cm. Luas lingkaran tersebut adalah .... (π = 22/7)",
       "jawaban": 1386,
       "pilihan": [
         { "id": "soal001-nomor019-A", "nilai": 1386 },
@@ -214,7 +214,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor020",
-      "soal": "Sebuah balok memiliki panjang 20 cm, lebar 12 cm, dan tinggi 8 cm. Luas permukaan balok tersebut adalah...",
+      "soal": "Sebuah balok memiliki panjang 20 cm, lebar 12 cm, dan tinggi 8 cm. Luas permukaan balok tersebut adalah ....",
       "jawaban": 992,
       "pilihan": [
         { "id": "soal001-nomor020-A", "nilai": 892 },
@@ -225,7 +225,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor021",
-      "soal": "3,5 km + 450 m + 2.500 cm = ... meter",
+      "soal": "3,5 km + 450 m + 2.500 cm = .... meter",
       "jawaban": 3975,
       "pilihan": [
         { "id": "soal001-nomor021-A", "nilai": 3945 },
@@ -236,7 +236,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor022",
-      "soal": "2 jam 35 menit + 3 jam 50 menit = ... menit",
+      "soal": "2 jam 35 menit + 3 jam 50 menit = .... menit",
       "jawaban": 385,
       "pilihan": [
         { "id": "soal001-nomor022-A", "nilai": 365 },
@@ -247,7 +247,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor023",
-      "soal": "Sebuah akuarium berukuran panjang 90 cm, lebar 40 cm, dan tinggi 35 cm. Volume akuarium tersebut adalah... liter",
+      "soal": "Sebuah akuarium berbentuk balok memiliki ukuran panjang 90 cm, lebar 40 cm, dan tinggi 35 cm. Volume akuarium tersebut adalah .... liter",
       "jawaban": 126,
       "pilihan": [
         { "id": "soal001-nomor023-A", "nilai": 116 },
@@ -258,7 +258,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor024",
-      "soal": "Ibu membeli 2,25 kg gula, 1.750 gram tepung, dan 0,5 kg margarin. Total berat belanjaan Ibu adalah... gram",
+      "soal": "Ibu membeli 2,25 kg gula, 1.750 gram tepung, dan 0,5 kg margarin. Total berat belanjaan Ibu adalah .... gram",
       "jawaban": 4500,
       "pilihan": [
         { "id": "soal001-nomor024-A", "nilai": 4600 },
@@ -269,7 +269,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor025",
-      "soal": "Sebuah mobil menempuh jarak 240 km dengan kecepatan 60 km/jam. Waktu yang diperlukan adalah... jam",
+      "soal": "Sebuah mobil berjalan dengan rata-rata kecepatan 60 km/jam. Jika jarak yang ditempuh adalah 240 km, maka waktu yang diperlukan adalah .... jam",
       "jawaban": 4,
       "pilihan": [
         { "id": "soal001-nomor025-A", "nilai": 3.5 },
@@ -280,7 +280,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor026",
-      "soal": "Keliling sebuah persegi 84 cm. Luas persegi tersebut adalah...",
+      "soal": "Keliling sebuah persegi adalah 84 cm. Maka luas persegi tersebut adalah ....",
       "jawaban": 441,
       "pilihan": [
         { "id": "soal001-nomor026-A", "nilai": 400 },
@@ -291,18 +291,18 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor027",
-      "soal": "Sebuah segitiga sama kaki memiliki keliling 56 cm. Jika panjang alasnya 20 cm, maka panjang masing-masing sisi yang sama adalah...",
-      "jawaban": 18,
+      "soal": "Sebuah segitiga sama sisi memiliki keliling 72 cm. maka panjang setiap sisinya adalah ....",
+      "jawaban": 24,
       "pilihan": [
         { "id": "soal001-nomor027-A", "nilai": 16 },
-        { "id": "soal001-nomor027-B", "nilai": 17 },
-        { "id": "soal001-nomor027-C", "nilai": 18 },
-        { "id": "soal001-nomor027-D", "nilai": 19 }
+        { "id": "soal001-nomor027-B", "nilai": 20 },
+        { "id": "soal001-nomor027-C", "nilai": 24 },
+        { "id": "soal001-nomor027-D", "nilai": 28 }
       ]
     },
     {
       "id": "soal001-nomor028",
-      "soal": "Volume sebuah balok 2.400 cm³. Jika panjang 20 cm dan lebar 10 cm, maka tinggi balok tersebut adalah...",
+      "soal": "Volume sebuah balok adalah 2.400 cm³. Jika panjang 20 cm dan lebar 10 cm, maka tinggi balok tersebut adalah ....",
       "jawaban": 12,
       "pilihan": [
         { "id": "soal001-nomor028-A", "nilai": 10 },
@@ -313,7 +313,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor029",
-      "soal": "Jari-jari sebuah lingkaran 28 cm. Keliling lingkaran tersebut adalah... (π = 22/7)",
+      "soal": "Jari-jari sebuah lingkaran 28 cm. Keliling lingkaran tersebut adalah .... (π = 22/7)",
       "jawaban": 176,
       "pilihan": [
         { "id": "soal001-nomor029-A", "nilai": 168 },
@@ -324,18 +324,18 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor030",
-      "soal": "Sebuah lapangan berbentuk persegi panjang dengan panjang 45 m dan lebar 30 m. Keliling lapangan tersebut adalah...",
-      "jawaban": 150,
+      "soal": "Sebuah lapangan berbentuk persegi panjang dengan panjang 45 m dan lebar 30 m. Maka luas lapangan tersebut adalah ....",
+      "jawaban": 1350,
       "pilihan": [
-        { "id": "soal001-nomor030-A", "nilai": 150 },
-        { "id": "soal001-nomor030-B", "nilai": 145 },
-        { "id": "soal001-nomor030-C", "nilai": 140 },
-        { "id": "soal001-nomor030-D", "nilai": 135 }
+        { "id": "soal001-nomor030-A", "nilai": 1350 },
+        { "id": "soal001-nomor030-B", "nilai": 1450 },
+        { "id": "soal001-nomor030-C", "nilai": 1550 },
+        { "id": "soal001-nomor030-D", "nilai": 1650 }
       ]
     },
     {
       "id": "soal001-nomor031",
-      "soal": "Sebuah prisma segitiga memiliki alas berbentuk segitiga siku-siku dengan panjang sisi 6 cm, 8 cm, dan 10 cm. Jika tinggi prisma 15 cm, volume prisma tersebut adalah...",
+      "soal": "Sebuah prisma segitiga memiliki alas berbentuk segitiga siku-siku dengan panjang sisi 6 cm, 8 cm, dan 10 cm. Jika tinggi prisma 15 cm, volume prisma tersebut adalah ....",
       "jawaban": 360,
       "pilihan": [
         { "id": "soal001-nomor031-A", "nilai": 360 },
@@ -346,7 +346,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor032",
-      "soal": "Sebuah tabung memiliki diameter alas 14 cm dan tinggi 20 cm. Volume tabung tersebut adalah... (π = 22/7)",
+      "soal": "Sebuah tabung memiliki diameter alas 14 cm dan tinggi 20 cm. Volume tabung tersebut adalah .... (π = 22/7)",
       "jawaban": 3080,
       "pilihan": [
         { "id": "soal001-nomor032-A", "nilai": 2980 },
@@ -357,7 +357,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor033",
-      "soal": "Sebuah kerucut memiliki jari-jari alas 7 cm dan tinggi 24 cm. Volume kerucut tersebut adalah... (π = 22/7)",
+      "soal": "Sebuah kerucut memiliki jari-jari alas 7 cm dan tinggi 24 cm. Volume kerucut tersebut adalah .... (π = 22/7)",
       "jawaban": 1232,
       "pilihan": [
         { "id": "soal001-nomor033-A", "nilai": 1122 },
@@ -368,7 +368,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor034",
-      "soal": "Besar sudut pada segitiga sama sisi adalah...",
+      "soal": "Besar sudut pada segitiga sama sisi adalah ....",
       "jawaban": 60,
       "pilihan": [
         { "id": "soal001-nomor034-A", "nilai": 45 },
@@ -379,7 +379,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor035",
-      "soal": "Sudut yang besarnya 135° termasuk sudut...",
+      "soal": "Sudut yang besarnya 135° termasuk sudut ....",
       "jawaban": "Tumpul",
       "pilihan": [
         { "id": "soal001-nomor035-A", "nilai": "Lancip" },
@@ -390,7 +390,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor036",
-      "soal": "Sebuah limas segiempat beraturan memiliki panjang sisi alas 10 cm dan tinggi limas 12 cm. Volume limas tersebut adalah...",
+      "soal": "Sebuah limas segiempat beraturan memiliki panjang sisi alas 10 cm dan tinggi limas 12 cm. Volume limas tersebut adalah ....",
       "jawaban": 400,
       "pilihan": [
         { "id": "soal001-nomor036-A", "nilai": 400 },
@@ -401,7 +401,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor037",
-      "soal": "Sebuah bola memiliki jari-jari 21 cm. Volume bola tersebut adalah... (π = 22/7)",
+      "soal": "Sebuah bola memiliki jari-jari 21 cm. Volume bola tersebut adalah .... (π = 22/7)",
       "jawaban": 38808,
       "pilihan": [
         { "id": "soal001-nomor037-A", "nilai": 38808 },
@@ -412,7 +412,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor038",
-      "soal": "Sebuah trapesium memiliki panjang sisi sejajar 12 cm dan 18 cm, serta tinggi 8 cm. Luas trapesium tersebut adalah...",
+      "soal": "Sebuah trapesium memiliki panjang sisi sejajar 12 cm dan 18 cm, serta tinggi 8 cm. Luas trapesium tersebut adalah ....",
       "jawaban": 120,
       "pilihan": [
         { "id": "soal001-nomor038-A", "nilai": 110 },
@@ -423,7 +423,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor039",
-      "soal": "Sebuah layang-layang memiliki diagonal 16 cm dan 24 cm. Luas layang-layang tersebut adalah...",
+      "soal": "Sebuah layang-layang memiliki diagonal 16 cm dan 24 cm. Luas layang-layang tersebut adalah ....",
       "jawaban": 192,
       "pilihan": [
         { "id": "soal001-nomor039-A", "nilai": 182 },
@@ -434,7 +434,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor040",
-      "soal": "Sebuah belah ketupat memiliki diagonal 20 cm dan 30 cm. Luas belah ketupat tersebut adalah...",
+      "soal": "Sebuah belah ketupat memiliki diagonal 20 cm dan 30 cm. Luas belah ketupat tersebut adalah ....",
       "jawaban": 300,
       "pilihan": [
         { "id": "soal001-nomor040-A", "nilai": 280 },
@@ -445,7 +445,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor041",
-      "soal": "Data nilai ulangan: 7, 8, 6, 9, 7, 8, 7, 6, 7, 9, 9. Modus dari data tersebut adalah...",
+      "soal": "Data nilai ulangan kelas 6 SD adalah sebagai berikut: 7, 8, 6, 9, 7, 8, 7, 6, 7, 9, 9. Modus dari data tersebut adalah ....",
       "jawaban": 7,
       "pilihan": [
         { "id": "soal001-nomor041-A", "nilai": 6 },
@@ -456,7 +456,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor042",
-      "soal": "Rata-rata nilai 8 siswa adalah 82. Jika nilai seorang siswa lainnya 91 digabungkan, rata-rata baru menjadi...",
+      "soal": "Rata-rata nilai 8 siswa adalah 82. Jika nilai seorang siswa lainnya 91 digabungkan, rata-rata baru menjadi ....",
       "jawaban": 83,
       "pilihan": [
         { "id": "soal001-nomor042-A", "nilai": 82.5 },
@@ -467,7 +467,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor043",
-      "soal": "Data tinggi badan (cm): 145, 148, 150, 152, 155, 158, 160. Median dari data tersebut adalah...",
+      "soal": "Data tinggi badan siswa kelas 5 SD dalam satuan centimeter adalah sebagai berikut: 145, 148, 150, 152, 155, 158, 160. Median dari data tersebut adalah ....",
       "jawaban": 152,
       "pilihan": [
         { "id": "soal001-nomor043-A", "nilai": 150 },
@@ -478,8 +478,8 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor044",
-      "soal": "Peluang munculnya mata dadu ganjil pada pelemparan sebuah dadu adalah...",
-      "jawaban": 0.5,
+      "soal": "Peluang munculnya mata dadu ganjil pada pelemparan sebuah dadu adalah ....",
+      "jawaban": "1/2",
       "pilihan": [
         { "id": "soal001-nomor044-A", "nilai": "1/6" },
         { "id": "soal001-nomor044-B", "nilai": "1/3" },
@@ -489,18 +489,18 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor045",
-      "soal": "Dalam sebuah kotak terdapat 4 bola merah, 3 bola biru, dan 3 bola hijau. Peluang terambil bola merah adalah...",
-      "jawaban": 0.4,
+      "soal": "Dalam sebuah kotak terdapat 8 bola merah, 2 bola biru, dan 10 bola hijau. Peluang terambil bola merah adalah ....",
+      "jawaban": "2/5",
       "pilihan": [
         { "id": "soal001-nomor045-A", "nilai": "2/5" },
-        { "id": "soal001-nomor045-B", "nilai": "3/10" },
-        { "id": "soal001-nomor045-C", "nilai": "4/5" },
+        { "id": "soal001-nomor045-B", "nilai": "4/5" },
+        { "id": "soal001-nomor045-C", "nilai": "3/10" },
         { "id": "soal001-nomor045-D", "nilai": "1/2" }
       ]
     },
     {
       "id": "soal001-nomor046",
-      "soal": "Data penjualan buku selama seminggu: Senin = 25, Selasa = 30, Rabu = 35, Kamis = 40, Jumat = 45, Sabtu = 59. Rata-rata penjualan per hari adalah...",
+      "soal": "Data penjualan buku selama seminggu: Senin = 25, Selasa = 30, Rabu = 35, Kamis = 40, Jumat = 45, Sabtu = 59. Rata-rata penjualan per hari adalah ....",
       "jawaban": 39,
       "pilihan": [
         { "id": "soal001-nomor046-A", "nilai": 35 },
@@ -511,7 +511,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor047",
-      "soal": "Diagram batang menunjukkan jumlah pengunjung perpustakaan: Senin = 40, Selasa = 35, Rabu = 50, Kamis = 45, Jumat = 55. Selisih pengunjung terbanyak dan tersedikit adalah...",
+      "soal": "Jumlah pengunjung perpustakaan dari dari senin sampai Jumat adalah sebagai berikut: 40, 35, 50, 45, 55. Selisih pengunjung terbanyak dan tersedikit adalah ....",
       "jawaban": 20,
       "pilihan": [
         { "id": "soal001-nomor047-A", "nilai": 15 },
@@ -522,7 +522,7 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor048",
-      "soal": "Data usia: 10, 11, 12, 10, 11, 13, 12, 11, 10, 11. Modus dari data tersebut adalah...",
+      "soal": "10, 11, 12, 10, 11, 13, 12, 11, 10, 11. Modus dari data tersebut adalah ....",
       "jawaban": 11,
       "pilihan": [
         { "id": "soal001-nomor048-A", "nilai": 10 },
@@ -533,22 +533,22 @@ class KuisMatematika {
     },
     {
       "id": "soal001-nomor049",
-      "soal": "Rata-rata dari data: 15, 18, 20, 22, 25 adalah...",
-      "jawaban": 20,
+      "soal": "15, 18, 20, 22, 25, 24, 25, 15, 20, 20, 22, 20. Rata-rata dari data tersebut adalah ....",
+      "jawaban": 20.5,
       "pilihan": [
-        { "id": "soal001-nomor049-A", "nilai": 18 },
-        { "id": "soal001-nomor049-B", "nilai": 19 },
-        { "id": "soal001-nomor049-C", "nilai": 20 },
-        { "id": "soal001-nomor049-D", "nilai": 21 }
+        { "id": "soal001-nomor049-A", "nilai": 20.5 },
+        { "id": "soal001-nomor049-B", "nilai": 21 },
+        { "id": "soal001-nomor049-C", "nilai": 21.5 },
+        { "id": "soal001-nomor049-D", "nilai": 20.6 }
       ]
     },
     {
       "id": "soal001-nomor050",
-      "soal": "Dalam sebuah kotak terdapat 4 kelereng merah, 5 kelereng biru, dan 6 kelereng hijau. Peluang terambil kelereng biru adalah...",
-      "jawaban": 0.333,
+      "soal": "Dalam sebuah kantong terdapat 4 kelereng merah, 5 kelereng biru, dan 6 kelereng hijau. Peluang terambil kelereng biru adalah ....",
+      "jawaban": "1/3",
       "pilihan": [
         { "id": "soal001-nomor050-A", "nilai": "4/15" },
-        { "id": "soal001-nomor050-B", "nilai": "5/10" },
+        { "id": "soal001-nomor050-B", "nilai": "5/12" },
         { "id": "soal001-nomor050-C", "nilai": "1/2" },
         { "id": "soal001-nomor050-D", "nilai": "1/3" }
                     ]
